@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Agence Stratégies, Béziers &amp; Montpellier</title>
+<meta name="description" content="Prendre un rendez-vous conseil gratuit avec l’Agence Stratégies : communication, marketing, e-commerce et IA en Occitanie. Entre Béziers et Montpellier.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&family=Sora:wght@600&display=swap">
+<link rel="stylesheet" href="styles.css">
+<style>
+  /* Page Contact — extension sur les tokens existants */
+  .contact-intro{padding-block:var(--space-3xl) var(--space-xl)}
+  .contact-intro h1{font:var(--display-weight) var(--text-display-s)/1.02 var(--font-display);letter-spacing:var(--tracking-display);max-width:16ch}
+  .contact-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:var(--space-3xl);padding-bottom:var(--section-gap-s)}
+  @media(max-width:860px){.contact-grid{grid-template-columns:1fr;gap:var(--space-2xl)}}
+  .form{display:grid;gap:var(--space-lg)}
+  .form .field-row{display:grid;gap:var(--space-2xs)}
+  .form label{font:700 var(--text-sm)/1.2 var(--font-body);color:var(--color-ink)}
+  .form input,.form select,.form textarea{width:100%;min-height:48px;padding:0 var(--space-md);border:1px solid var(--color-rule);border-radius:var(--radius-input);background:var(--color-paper);color:var(--color-ink);transition:border-color var(--dur-short) var(--ease-out),box-shadow var(--dur-short) var(--ease-out)}
+  .form textarea{min-height:140px;padding:var(--space-sm) var(--space-md);resize:vertical}
+  .form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--color-accent);box-shadow:0 0 0 3px oklch(49% 0.187 260.9 / .15)}
+  .form .two{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-lg)}
+  @media(max-width:520px){.form .two{grid-template-columns:1fr}}
+  .form .consent{display:flex;gap:var(--space-sm);align-items:flex-start;font:400 var(--text-sm)/1.4 var(--font-body);color:var(--color-muted)}
+  .form .consent input{min-height:auto;width:18px;height:18px;margin-top:3px;flex:0 0 auto}
+  .aside-card{border:1px solid var(--color-rule);border-radius:var(--radius-card);padding:var(--space-xl);align-self:start}
+  .aside-card h2{font:600 var(--text-title)/1.1 var(--font-display);margin-bottom:var(--space-md)}
+  .hours{margin-top:var(--space-lg);padding-top:var(--space-lg);border-top:1px solid var(--color-rule);font:400 var(--text-sm)/1.6 var(--font-body);color:var(--color-muted)}
+  .map{margin-top:var(--space-lg);height:180px;border-radius:var(--radius-card);background:
+     linear-gradient(135deg, var(--color-paper-2), var(--color-paper-3));
+     display:flex;align-items:flex-end;padding:var(--space-md);font:700 var(--text-sm)/1 var(--font-body);color:var(--color-ink-2)}
+</style>
+</head>
+<body>
+
+<header class="nav field">
+  <div class="container nav__inner">
+    <a class="nav__mark" href="https://agence-strategies.fr/" aria-label="Agence Stratégies, accueil"><img src="images/logo-strategies-blanc.webp" width="300" height="102" alt=""></a>
+    <nav aria-label="Principal">
+      <ul class="nav__links">
+        <li><a href="https://agence-strategies.fr/agence-de-communication-montpellier/">Communication</a></li>
+        <li><a href="https://agence-strategies.fr/agence-marketing-montpellier/">Marketing</a></li>
+        <li><a href="https://agence-strategies.fr/agence-e-commerce-montpellier/">E-commerce</a></li>
+        <li><a href="https://agence-strategies.fr/integrations-ia-automatisation-nos-cas-dusage-pour-votre-entreprise/">IA &amp; automatisations</a></li>
+        <li><a href="https://strategies-formations.fr/">Formations</a></li>
+        <li><a href="https://agence-strategies.fr/nos-clients/">Clients</a></li>
+        <li><a href="https://agence-strategies.fr/sylvain-gueraiche/">À propos</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--on-field nav__cta" href="/contact">Prendre RDV</a>
+    <details class="nav__menu">
+      <summary>Menu</summary>
+      <ul>
+        <li><a href="https://agence-strategies.fr/agence-de-communication-montpellier/">Communication</a></li>
+        <li><a href="https://agence-strategies.fr/agence-marketing-montpellier/">Marketing</a></li>
+        <li><a href="https://agence-strategies.fr/agence-e-commerce-montpellier/">E-commerce</a></li>
+        <li><a href="https://agence-strategies.fr/integrations-ia-automatisation-nos-cas-dusage-pour-votre-entreprise/">IA &amp; automatisations</a></li>
+        <li><a href="https://strategies-formations.fr/">Formations</a></li>
+        <li><a href="https://agence-strategies.fr/nos-clients/">Clients</a></li>
+      </ul>
+    </details>
+  </div>
+</header>
+
+<main>
+  <section class="contact-intro">
+    <div class="container">
+      <h1>Parlons de votre projet.</h1>
+      <p class="lead" style="max-width:52ch;margin-top:var(--space-md)">Le premier rendez-vous de conseil est gratuit. Dites-nous où vous en êtes&nbsp;: on identifie vos leviers et on vous rappelle sous 48&nbsp;h.</p>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="contact-grid">
+      <!-- Formulaire (maquette, non relié) -->
+      <form class="form" aria-label="Demande de rendez-vous">
+        <div class="two">
+          <div class="field-row"><label for="nom">Nom et prénom</label><input id="nom" name="nom" type="text" autocomplete="name" placeholder="Camille Durand"></div>
+          <div class="field-row"><label for="entreprise">Entreprise</label><input id="entreprise" name="entreprise" type="text" autocomplete="organization" placeholder="Votre société"></div>
+        </div>
+        <div class="two">
+          <div class="field-row"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" placeholder="camille@societe.fr"></div>
+          <div class="field-row"><label for="tel">Téléphone</label><input id="tel" name="tel" type="tel" autocomplete="tel" placeholder="06 00 00 00 00"></div>
+        </div>
+        <div class="field-row">
+          <label for="besoin">Votre besoin principal</label>
+          <select id="besoin" name="besoin">
+            <option>Communication &amp; identité</option>
+            <option>Marketing, SEO / SEA</option>
+            <option>E-commerce</option>
+            <option>IA &amp; automatisations</option>
+            <option>Formation</option>
+            <option>Je ne sais pas encore</option>
+          </select>
+        </div>
+        <div class="field-row"><label for="message">Votre projet en quelques mots</label><textarea id="message" name="message" placeholder="Contexte, objectifs, échéance…"></textarea></div>
+        <label class="consent"><input type="checkbox"> J’accepte d’être recontacté·e au sujet de ma demande. Mes données ne sont pas cédées à des tiers.</label>
+        <div class="actions"><button class="btn btn--seal" type="submit">Envoyer ma demande</button><a class="link" href="tel:+33660273225">ou appeler le 06 60 27 32 25</a></div>
+      </form>
+
+      <!-- Carte coordonnées -->
+      <aside class="aside-card">
+        <h2>Coordonnées</h2>
+        <dl class="facts facts--contact">
+          <div><dt>Adresse</dt><dd>8 rue Henri Matisse<br>34420 Portiragnes</dd></div>
+          <div><dt>Téléphone</dt><dd><a href="tel:+33660273225">06&nbsp;60&nbsp;27&nbsp;32&nbsp;25</a></dd></div>
+          <div><dt>Secteur</dt><dd>Béziers, Montpellier, Narbonne et toute l’Occitanie</dd></div>
+          <div><dt>Prochaine date</dt><dd><a href="https://agence-strategies.fr/salon-ia-montpellier-2026/">Salon IA Montpellier</a>, le <time datetime="2026-12-09">9 décembre 2026</time></dd></div>
+        </dl>
+        <p class="hours">Activateur France Num · NDA formateur 76341468534 · Certification RNCP chef de projet IA.</p>
+        <div class="map" aria-hidden="true">Portiragnes · Occitanie</div>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<footer class="footer field">
+  <div class="container footer__inner">
+    <a class="footer__mark" href="https://agence-strategies.fr/" aria-label="Agence Stratégies, accueil"><img src="images/logo-strategies-blanc.webp" width="300" height="102" alt="" loading="lazy"></a>
+    <p class="colophon">Agence Stratégies, 8 rue Henri Matisse, 34420 Portiragnes, <a href="tel:+33660273225">06&nbsp;60&nbsp;27&nbsp;32&nbsp;25</a>. <a href="https://pulse-beziers.fr/">Pulse Béziers</a>, <a href="https://lamelee.com/">La Mêlée</a>, CCI Occitanie.</p>
+    <ul class="footer__links">
+      <li><a href="https://agence-strategies.fr/sylvain-gueraiche/">À propos</a></li>
+      <li><a href="https://agence-strategies.fr/blog/">Actualités</a></li>
+      <li><a href="https://iarama.fr/">Diagnostic IA gratuit</a></li>
+      <li><a href="https://agence-strategies.fr/mentions-legales/">Mentions légales</a></li>
+      <li><a href="https://agence-strategies.fr/politique-de-confidentialite/">Politique de confidentialité</a></li>
+    </ul>
+  </div>
+</footer>
+
+</body>
+</html>
